@@ -1,4 +1,5 @@
 # Summary
 
-- [Resources](pages/chapter_1.md)
-    - [Contribution Guidelines](pages/Contribution.md)
+- [Resources](pages/resources.md)
+    - [Contribution Guidelines](pages/contribution.md)
+    - [Mapping Guide](pages/mapping.md)
