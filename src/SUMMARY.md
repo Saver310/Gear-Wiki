@@ -1,3 +1,4 @@
 # Summary
 
-- [Chapter 1](./chapter_1.md)
+- [Resources](pages/chapter_1.md)
+    - [Contribution Guidelines](pages/Contribution.md)
