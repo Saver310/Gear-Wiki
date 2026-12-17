@@ -35,7 +35,7 @@ Now for the fun part. To start, you need software. My personal recommendations a
 You can use any program of your choice. Take a look in the `Resources/Textures/Objects/Tools/Lighters` folder. This is where you'll find the sprites for the lighters. 
 We will be taking `cheap_icon_base.png` as a base. 
 
-Create a new folder at `Resources/Textures/Objects/Tools/Lighters` (create the folders if they don't exist) titled `<sprite_name>.rsi`,  copy over the sprites `lighter_flame.png`, `cheap_icon_base.png` and `basic_icon_top.png` over to your new folder. Rename `cheap_icon_base.png` to `icon.png` and `basic_icon_top.png` to `top.png`.
+Create a new folder at `Resources/_Gearstation/Textures/Objects/Tools/Lighters` (create the folders if they don't exist) titled `<sprite_name>.rsi`,  copy over the sprites `lighter_flame.png`, `cheap_icon_base.png` and `basic_icon_top.png` over to your new folder. Rename `cheap_icon_base.png` to `icon.png` and `basic_icon_top.png` to `top.png`.
 
 You might've noticed that the folder has an ".rsi" at the end. This is to ensure that the game recognizes that the folder actually stores sprites. But wait, that's not all! You are also gonna need a `meta.json` file stored in said folder. Here's an example:
 
