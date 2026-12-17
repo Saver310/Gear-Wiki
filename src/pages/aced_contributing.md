@@ -95,3 +95,7 @@ Here's an example of a basic prototype of a custom lighter:
 ```
 
 The `sprite` field must match whatever you named your RSI to display properly. Once the prototype is put in the `lighters.yml` file, it should be available in the sandbox menu.
+
+## Testing
+
+Run `RUN_THIS.py` with Python, then launch the server and client (`runserver` and `runclient`).
