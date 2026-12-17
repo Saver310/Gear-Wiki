@@ -59,10 +59,13 @@ You might've noticed that the folder has an ".rsi" at the end. This is to ensure
             ]
         },
         {
+            "name": "top"
+        },
+        {
             "name": "icon"
         }
     ]
 }
 ```
 
-This file ensures that the flame animation is, well, animated and that your sprite actually appears in-game. With that done, open up `icon.png` in an art program, edit the sprite, and save the file once you're happy with the result.
+This file ensures that the flame animation is, well, animated and that your sprite actually appears in-game. With that done, open up `icon.png` (you can edit `top.png` too if you wish) in an art program, edit the sprite, and save the file once you're happy with the result.
