@@ -69,3 +69,29 @@ You might've noticed that the folder has an ".rsi" at the end. This is to ensure
 ```
 
 This file ensures that the flame animation is, well, animated and that your sprite actually appears in-game. With that done, open up `icon.png` (you can edit `top.png` too if you wish) in an art program, edit the sprite, and save the file once you're happy with the result.
+
+## Prototyping
+
+With the sprites out of the way, you can now start actually implementing the lighter in. Create a new file at `Resources/Prototypes/_Gearstation/Entities/Objects/Tools/` (create the folders if they don't exist) named `lighters.yml` if it doesn't exist.
+
+Here's an example of a basic prototype of a custom lighter:
+
+```
+- type: entity
+  name: whiskey lighter
+  parent: Lighter
+  id: WhiskeyLighter
+  description: "Despite its name, it should not be dipped in a glass of whiskey."
+  components:
+  - type: Sprite
+    sprite: _Gearstation/Objects/Tools/Lighters/whiskey.rsi
+    layers:
+    - state: icon
+    - state: top
+    - state: lighter_flame
+      visible: false
+      shader: unshaded
+      map: [ "flame" ]
+```
+
+The `sprite` field must match whatever you named your RSI to display properly. Once the prototype is put in the `lighters.yml` file, it should be available in the sandbox menu.
