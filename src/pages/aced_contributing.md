@@ -6,7 +6,7 @@ This guide will teach you on how to add and PR your very own personal item (a li
 
 ## Getting Started
 
-This guide assumes you have git installed and the basic knowledge of git and the terminal. Don't be afraid to write in the #help channel of the Discord if you're stuck!
+This guide assumes you have [Git](https://git-scm.com/), [Python 3.7+](https://www.python.org/) and [.NET 10.0 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) installed and the basic knowledge of Git and the terminal. Don't be afraid to write in the #help channel of the Discord if you're stuck!
 
 To get started, you must first fork the repository and clone it to your computer.
 
