@@ -1,0 +1,68 @@
+# The Aced Guide to Contributing
+
+Need a light?
+
+This guide will teach you on how to add and PR your very own personal item (a lighter) to Gear Station!
+
+## Getting Started
+
+This guide assumes you have git installed and the basic knowledge of git and the terminal. Don't be afraid to write in the #help channel of the Discord if you're stuck!
+
+To get started, you must first fork the repository and clone it to your computer.
+
+Forking is simple enough, simply go to Gear Station's repository page and press the "Fork" button, then press the "Create fork" button. 
+
+With that done, you should be redirected to your forked repo. Press the "Code" button and copy the web URL. Open up your terminal of choice and write:
+```zsh 
+git clone <YOUR URL HERE>
+```
+ After that's done, type in:
+```zsh 
+cd Gear-Station
+git checkout -b <name_of_your_branch>
+```
+
+Congratulations, you have succesfully forked, cloned the repo and made yourself a new branch!
+
+## Spriting
+
+Now for the fun part. To start, you need software. My personal recommendations are:
+
+- [Aseprite](https://aseprite.org/) (paid, $19.99)
+- [LibreSprite](https://libresprite.github.io) (free fork)
+- [GIMP](https://www.gimp.org/) (FOSS art package)
+
+You can use any program of your choice. Take a look in the `Resources/Textures/Objects/Tools/Lighters` folder. This is where you'll find the sprites for the lighters. 
+We will be taking `cheap_icon_base.png` as a base. 
+
+Create a new folder at `Resources/Textures/Objects/Tools/Lighters` (create the folders if they don't exist) titled `<sprite_name>.rsi`,  copy over the `lighter_flame.png` sprite and the `cheap_icon_base.png` sprite over to your new folder and rename it to `icon.png`. 
+
+You might've noticed that the folder has an ".rsi" at the end. This is to ensure that the game recognizes that the folder actually stores sprites. But wait, that's not all! You are also gonna need a `meta.json` file stored in said folder. Here's an example:
+
+```
+{
+    "version": 1,
+    "license": "CC-BY-SA-3.0",
+    "copyright": "Sprites created by Saver310",
+    "size": {
+        "x": 32,
+        "y": 32
+    },
+    "states": [
+        {
+            "name": "lighter_flame",
+            "delays": [
+                [
+                    0.2,
+                    0.1
+                ]
+            ]
+        },
+        {
+            "name": "icon"
+        }
+    ]
+}
+```
+
+This file ensures that the flame animation is, well, animated and that your sprite actually appears in-game. With that done, open up `icon.png` in an art program, edit the sprite, and save the file once you're happy with the result.
