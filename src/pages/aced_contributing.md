@@ -4,7 +4,7 @@ Need a light?
 
 This guide will teach you on how to add and PR your very own personal item (a lighter) to Gear Station!
 
-## Getting Started
+## Quick Start
 
 This guide assumes you have [Git](https://git-scm.com/), [Python 3.7+](https://www.python.org/) and [.NET 10.0 SDK](https://dotnet.microsoft.com/download/dotnet/10.0) installed and the basic knowledge of Git and the terminal. Don't be afraid to write in the #help channel of the Discord if you're stuck!
 
