@@ -142,4 +142,6 @@ insert screenshots of the lighter here
 - add: Added a new whiskey lighter.
 ```
 
-Remember to add screenshots of said lighter, and that every change must end with a dot for the changelog! With all filled out, you can now press the "Create pull request" button. Congratulations, you just PRed your own lighter! You now have the privilege to spam the "Merge my fucking PR" GIF all day long! (For legal reasons, that is a joke. Please refrain from spamming it in the chat.) Thank you for contributing to Gear!
+Remember to add screenshots of said lighter, and that every change must end with a dot for the changelog! With all filled out, you can now press the "Create pull request" button. Congratulations, you just PRed your own lighter! You now have the privilege to spam the "Merge my fucking PR" GIF all day long! (For legal reasons, that is a joke. Please refrain from spamming it in the chat.) 
+
+Thank you for contributing to Gear!
