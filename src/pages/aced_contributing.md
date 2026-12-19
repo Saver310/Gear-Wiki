@@ -112,3 +112,32 @@ You can of course change the commit message to anything you like. After that, yo
 git push
 ```
 
+## The Dreaded PR
+
+If you did every step correctly and go to your repo, there should be an alert that "Your branch had recent pushes". Press the compare and pull request button. Title your pull request creatively, the description should be self explanatory. Here's an example of a filled out PR description:
+
+```
+## Description
+Adds a new whiskey lighter.
+
+## Why/Balancing
+I want to become contributor, for real!
+
+## Media (Video/Screenshots)
+insert screenshots of the lighter here
+
+## Checks
+
+- [X] I do not require assistance to complete the PR.
+- [X] Before posting/requesting review of a PR, I have verified that the changes work.
+- [X] I have added screenshots/videos of the changes, or this PR does not change in-game mechanics.
+- [X] I affirm that my changes are licensed under the [MIT License](https://github.com/ss14Starlight/space-station-14/blob/Starlight/LICENSE.TXT) and grant permission for use in this repository under its conditions.
+- [X] I affirm that this PR is not primarily AI generated. Any AI use was to assist or debug.
+
+**Changelog**
+
+:cl: Saver310
+- add: Added a new whiskey lighter.
+```
+
+Remember to add screenshots of said lighter, and that every change must end with a dot for the changelog! With all filled out, you can now press the "Create pull request" button. Congratulations, you just PRed your own lighter! You now have the privilege to spam the "Merge my fucking PR" GIF all day long! (For legal reasons, that is a joke. Please refrain from spamming it in the chat.) Thank you for contributing to Gear!
