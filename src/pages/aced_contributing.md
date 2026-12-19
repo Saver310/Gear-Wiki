@@ -94,8 +94,8 @@ Here's an example of a basic prototype of a custom lighter:
       map: [ "flame" ]
 ```
 
-The `sprite` field must match whatever you named your RSI to display properly. Once the prototype is put in the `lighters.yml` file, it should be available in the sandbox menu.
+Change the `id`, `name` and `description` fields to your liking. The `sprite` field must match whatever you named your RSI to display properly. Once the prototype is put in the `lighters.yml` file, it should be available in the sandbox menu.
 
 ## Testing
 
-Run `RUN_THIS.py` with Python, then launch the server and client (`runserver` and `runclient`).
+Run `RUN_THIS.py` with Python, then launch the client and server  (`runclient` and `runserver`). The client window should open up after a while, and you should be greeted to a main menu. Connect to localhost, and you should be teleported to a dev area if everything went right. Open the sandbox menu (default B) and click on Spawn Entities. Search for your lighter. If you did everything correctly it should show up, and you should be able to spawn it, and well, use it, too.
